@@ -8,6 +8,10 @@ It is a Supervised and Regression task.
   
   
 1. Data cleaning and formatting    
+  [image1]  
+We got an data which contains 37 columns.  The first thing is we need to know what all the column names meant.  
+So I look at this File. [DC Energy Benchmarking Data Glossary](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Data%20Glossary%20for%20Energy%20and%20Water%20Performance%20Benchmarking%20Data%20Results_3.pdf)  
+
 
 ---  
 
