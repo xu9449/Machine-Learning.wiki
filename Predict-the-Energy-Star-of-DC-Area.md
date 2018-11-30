@@ -1,5 +1,5 @@
 Problem Definition  
-  
+
 we will work with [public available building energy data](http://opendata.dc.gov/) from Washington D.C.
 We want to use the energy data to building and interpret the results to find the factors which influence the score.  
 It is a Supervised and Regression task.  
@@ -19,7 +19,12 @@ Here we need to deal with the Missing Data and Outliers.
 ---  
 
 
-2. Exploratory data analysis
+2. Exploratory data analysis .   
+
+[Pearson correlation coefficient](https://www.statisticshowto.datasciencecentral.com/probability-and-statistics/correlation-coefficient-formula/)
+
+---
+
 3. Feature engineering and selection
 4. Compare several machine learning models on a performance metric
 5. Perform hyperparameter tuning on the best model
