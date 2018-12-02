@@ -22,6 +22,12 @@ It is totally depends upon the importance of the variable.
 
 
 2. Exploratory data analysis .   
+Why the it has many negative value in the image.  
+Kenel Density Estimation
+Foundation:  
+what is a Kernel.  
+
+
 
 why so many buildings have very high and very low scores which we could by selecting these buildings and seeing what they have in common. (a better method of scoring buildings) 
 
