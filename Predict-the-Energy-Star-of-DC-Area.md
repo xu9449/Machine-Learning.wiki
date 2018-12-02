@@ -13,13 +13,18 @@ We got an data which contains 37 columns.  The first thing is we need to know wh
 So I look at this File. [DC Energy Benchmarking Data Glossary](https://doee.dc.gov/sites/default/files/dc/sites/ddoe/publication/attachments/Data%20Glossary%20for%20Energy%20and%20Water%20Performance%20Benchmarking%20Data%20Results_3.pdf)  
   
 Missing Data and Outliers   
-Here we need to deal with the Missing Data and Outliers.   
+Here we need to deal with the Missing Data and Outliers.  
+It is totally depends upon the importance of the variable. 
+ 
 
 
 ---  
 
 
 2. Exploratory data analysis .   
+
+why so many buildings have very high and very low scores which we could by selecting these buildings and seeing what they have in common. (a better method of scoring buildings) 
+
 
 [Pearson correlation coefficient](https://www.statisticshowto.datasciencecentral.com/probability-and-statistics/correlation-coefficient-formula/)
 
